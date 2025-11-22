@@ -1,0 +1,18 @@
+{
+"name": "lab1-backend",
+"version": "0.1.0",
+"description": "Lab 1: Basic REST API with Docker and Render deploy (JS/Express)",
+"private": true,
+"type": "commonjs",
+"engines": { "node": ">=20" },
+"scripts": {
+"start": "node src/index.js",
+"dev": "npx nodemon index.js"
+},
+"dependencies": {
+"express": "^4.19.2"
+},
+"devDependencies": {
+"nodemon": "^3.1.0"
+}
+}
